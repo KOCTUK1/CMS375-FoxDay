@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+</head>
+<body>
+    <h1>Register For Fox Day Events</h1>
+    
+    <form action = "process.php" method = "POST">
+        <label>Name: </label>
+        <input type = "text" name = "student_name">
+        <br><br>
+
+        <label>Email: </label>
+        <input type = "email" name = "student_email">
+        <br><br>
+
+        <label>Event: </label>
+        <select name = "event">
+            <option value="">-- Choose an event --</option>
+            <option value = "Fox Day Scavenger Hunt">Fox Day Scavenger Hunt</option>
+            <option value = "Dance Battle With The Fox">Dance Battle With The Fox</option>
+            <option value = "Water Balloon Fight With Professors">Water Balloon Fight With Professors</option>
+            <option value = "Album signing with Sabrina Carpenter">Album signing with Sabrina Carpenter</option>
+        </select>
+        <br><br>
+
+        <label>Year: </label>
+        <select name = "year">
+            <option value="">-- Choose a Cohort --</option>
+            <option value = "Freshman">Freshman</option>
+            <option value = "Sophomore">Sophomore</option>
+            <option value = "Junior">Junior</option>
+            <option value = "Senior">Senior</option>
+        </select>
+        <br><br>
+        
+
+        <label>What are you most excited for?</label>
+        <textarea name = "student_message"></textarea>
+        <br><br>
+
+        <label>
+            <input type="checkbox" name="secret" value="yes">
+            I solemnly swear I am up to no good
+        </label>
+        <br><br>
+
+        <button type = "submit">Submit</button>
+        <br><br>
+
+    </form>
+
+</body>
+</html>
